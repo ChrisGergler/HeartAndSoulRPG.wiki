@@ -40,4 +40,4 @@ You may have a minimum of 4 Health and a minimum of 4 Spirit.
 
 The second factor is an increasing value based on your level, backgrounds, and selected features. 
 
-## 
+## Skill Points
