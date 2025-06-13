@@ -36,7 +36,8 @@ While you progress, you gain 1 attribute point that can be spent anywhere per le
 
 ## Health and Spirit
 Health and Spirit are calculated by two factors. The first factor is the sum total of your Heart Attributes.
-You may have a minimum of 4 Health. 
+You may have a minimum of 4 Health and a minimum of 4 Spirit. 
 
 The second factor is an increasing value based on your level, backgrounds, and selected features. 
 
+## 
