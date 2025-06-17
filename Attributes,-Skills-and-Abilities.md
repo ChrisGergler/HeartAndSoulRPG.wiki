@@ -1,6 +1,26 @@
 # Attributes
 
-These are the primary identifies of a character's powers and skills. There are 6 core Attributes.
+
+While you progress, you gain 1 attribute point that can be spent anywhere per level.
+
+### Heart Attributes
+* Strength
+* Agility
+* Vitality
+
+### Soul Attributes
+* Presence
+* Will
+* Intellect
+
+## Calculated
+
+### Health and Spirit
+Health and Spirit are calculated by two factors. The first factor is the sum total of your Heart Attributes.
+You may have a minimum of 4 Health and a minimum of 4 Spirit. 
+
+The second factor is an increasing value based on your level, backgrounds, and selected features. 
+
 
 # Skills and Feats
 
