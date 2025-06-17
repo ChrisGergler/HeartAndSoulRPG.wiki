@@ -9,6 +9,7 @@ _Brian the grease mage really loves magic, but he also likes parlor magics, whic
 
 These are the opening skills. Depending on the story being told, other skills may be added or modified based on what the GM and players agree to.
 
+(Primary)
 * Academia
 * Acrobatics
 * Animal handling
@@ -19,16 +20,17 @@ These are the opening skills. Depending on the story being told, other skills ma
 * Diplomacy
 * Heal
 * Intimidation
-* Perform
+* Investigation
 * Perception
+* Perform
 * Sense Motive
 * Stealth
 * Survival
-* 
-* 
-* 
-* 
-* 
+* Spellcraft
+* Fly
+* Ride
+* Sailing
+* Logistics
 *
 * 
 * 
