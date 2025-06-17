@@ -1,3 +1,7 @@
+# Attributes
+
+These are the primary identifies of a character's powers and skills. There are 6 core Attributes.
+
 # Skills and Feats
 
 ## Skills
