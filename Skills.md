@@ -19,9 +19,9 @@ Academia is a selectable skill. Meaning it has multiple options beneath it as we
 > **Culture** - The general local practices and customs of regions
 > **History** - The ties and events of the world
 > **Faiths** - The understanding of beings of great power, places beyond the earthly realms
-> **Magics **- The mystic world of arcane and sorcery
-> ****Nature ****- Plants, animals, and the natural world!
-> ****Politics ****- The ebb and flow of societal situations, the who's who
+> **Magics**- The mystic world of arcane and sorcery
+> **Nature**- Plants, animals, and the natural world!
+> **Politics**- The ebb and flow of societal situations, the who's who
 
 **Acrobatics**
 **Animal handling**
