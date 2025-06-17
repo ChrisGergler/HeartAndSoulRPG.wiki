@@ -14,14 +14,14 @@ These are the opening skills. Depending on the story being told, other skills ma
 **Academia**
 Academia is a selectable skill. Meaning it has multiple options beneath it as well to go into. The different subjects of study help determine whether or not your character knows something about a situation or subject. Additionally, _ANY_ academia skill can be used to perform research. 
 
-> Here are some of the core examples of subjects for Academia. Speak with your table to identify if other subjects are applicable.
-> **Architecture** - The methods of construction and design for both form and function.
-> **Culture** - The general local practices and customs of regions
-> **History** - The ties and events of the world
-> **Faiths** - The understanding of beings of great power, places beyond the earthly realms
-> **Magics**- The mystic world of arcane and sorcery
-> **Nature**- Plants, animals, and the natural world!
-> **Politics**- The ebb and flow of societal situations, the who's who
+Here are some of the core examples of subjects for Academia. Speak with your table to identify if other subjects are applicable.
+**Architecture** - The methods of construction and design for both form and function.
+**Culture** - The general local practices and customs of regions
+**History** - The ties and events of the world
+**Faiths** - The understanding of beings of great power, places beyond the earthly realms
+**Magics**- The mystic world of arcane and sorcery
+**Nature**- Plants, animals, and the natural world!
+**Politics**- The ebb and flow of societal situations, the who's who
 
 **Acrobatics**
 **Animal handling**
