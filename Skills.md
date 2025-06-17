@@ -32,17 +32,21 @@ Guide and manage creature companions, or identify new ones with this.
 **Arcanery**
 Break down what spells are formed and help build up your own. Without points in Arcanery, you cannot examine the magical forces of the world, such as reading residual magics or following leylines.
 
-Athletics
+**Athletics**
+Demonstrate your strength, endurance, and raw physical capabilities. 
 
-Craft
+**Craft**
+Using your own two hands, build, construct, brew or otherwise put together components and materials. Make something of your own.
 
-Device Manipulation
+**Device Manipulation**
+Open a lock, disable a trap, manipulate clockwork, or otherwise exploit the mechanical nature of machines.
 
-Deception
+**Deception**
+Lies, Disguise, and bluffing! 
 
 Diplomacy
 
-Fly
+Flight 
 
 Heal
 
