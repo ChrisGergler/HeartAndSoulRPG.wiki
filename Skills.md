@@ -10,6 +10,7 @@ _Brian the grease mage really loves magic, but he also likes parlor magics, whic
 These are the opening skills. Depending on the story being told, other skills may be added or modified based on what the GM and players agree to.
 
 (Primary)
+
 **Academia**
 > Academia is a selectable skill. Meaning it has multiple options beneath it as well to go into. The different subjects of study help determine whether or not your character knows something about a situation or subject. Additionally, _ANY_ academia skill can be used to perform research. 
 
