@@ -89,7 +89,6 @@ Use this to avoid being found. Stealth can mean blending into crowds, tucking yo
 **Survival**  
 Do you know where the dangerous spots of town are? Can you find fresh drinkable water in the woods? Need to track a snake in the dunes? Use survival to track, set up temporary shelter, gather food, and intuit the danger of a region. 
  
-
 ## Feats
 Feats are advancements within a character as they grow. They are the "Eureka" moments of skill development, and highlight significant progress within a skill. Mind you, significant progress does not have to be a sudden expansion of talent, or going from never using a needle and thread to stitching advanced embroidery. It can also be recognizing a common form of double-speak or realizing that you've been trying too hard to stay rigid while balancing that you throw yourself off balance. Feats are wonderful character moments that should happen once per level.
 
