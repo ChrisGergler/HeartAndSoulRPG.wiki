@@ -13,25 +13,25 @@ These are the opening skills. Depending on the story being told, other skills ma
 * Academia
 * Acrobatics
 * Animal handling
+* Arcanery
 * Athletics
 * Craft
 * Device Manipulation
 * Deception
 * Diplomacy
+* Fly
 * Heal
 * Intimidation
 * Investigation
+* Logistics
+* Occult
 * Perception
 * Perform
+* Ride
+* Sailing
 * Sense Motive
 * Stealth
 * Survival
-* Spellcraft
-* Fly
-* Ride
-* Sailing
-* Logistics
-*
 * 
 * 
 * 
