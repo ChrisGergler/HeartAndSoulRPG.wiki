@@ -35,6 +35,9 @@ Break down what spells are formed and help build up your own. Without points in 
 **Athletics**
 Demonstrate your strength, endurance, and raw physical capabilities. 
 
+**Aviation**
+Maintain flight and piloting skills. For different kinds of gliders, wings, balloons...
+
 **Craft**
 Using your own two hands, build, construct, brew or otherwise put together components and materials. Make something of your own.
 
@@ -45,35 +48,46 @@ Open a lock, disable a trap, manipulate clockwork, or otherwise exploit the mech
 Lies, Disguise, and bluffing! 
 
 Diplomacy
-
-Flight 
+Discuss and persuade others to shift their mindset.
 
 Heal
+Your medical knowledge and how to put the body back together. Magic alone isn't enough to stitch skin back together and weave muscle back in place.
 
 Intimidation
+Defy opposition, antagonize and startle others by presenting a fearsome front.
 
 Investigation
+Uncover the secrets of an area, discover hidden doorways, obscurred traps, and seek out specific objects within an area. Leave no stone unturned.
 
 Logistics
+Managing the methods of packing, organizational skills, and ensuring that you are properly balancing weights and loads to optimize space is a core skill. This helps with long distance travel, your own individual inventory, maintaining a home base and making sure that while you're away, production or shipments are being made. 
 
 Occult
+Not all abilities are ones of this world. Tap into the realm of the supernatural whether that be establishing a group prayer to a benevolent deity, or clashing your will against a possession that simply doesn't want to leave.
 
 Perception
+Use your senses to guide you towards something or someone. What information can you discern from where you are?
 
 Perform
+Put on a performance! Dance, sing, you get to pick.
 
 Profession
+When craft and perform don't apply, profession is the skillset that encompases precise skills related to running or participating in a business. Perhaps your profession is in providing legal council, or maybe you're a master at laundering clothes. You decide.
 
 Ride
+Make sure you stay in the saddle! This also applies to driving carts, or managing a sled.
 
 Sailing
+Take to the high seas or sands! Manage the day to day operations and steering of a sizable vessel.
 
 Sense Motive
+Not all words spoken are true. Not all who are stoic are not also weeping inside. Use this to try and determine if you would miss something by dealing with what's shown on the surface. Detect lies, gather a guess at another's thoughts, identify hostility or compassion hidden away.
 
 Stealth
+Use this to avoid being found. Stealth can mean blending into crowds, tucking yourself into shadows. Holding your breath from around a corner, or even merely shrinking into the corner of the room and trying to be unnoticeable.
 
 Survival
-
+Do you know where the dangerous spots of town are? Can you find fresh drinkable water in the woods? Need to track a snake in the dunes? Use survival to track, set up temporary shelter, gather food, and intuit the danger of a region. 
  
 
 ## Feats
