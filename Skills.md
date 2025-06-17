@@ -24,10 +24,13 @@ Here are some of the core examples of subjects for Academia. Speak with your tab
  **Politics**- The ebb and flow of societal situations, the who's who
 
 **Acrobatics**
+Manipulate your body with finesse and flexibility. Balancing, bending, precision leaps all fall under acrobatics.
 
 **Animal handling**
+Guide and manage creature companions, or identify new ones with this.
 
 **Arcanery**
+Break down what spells are formed and help build up your own. Without points in Arcanery, you cannot examine the magical forces of the world, such as reading residual magics or following leylines.
 
 Athletics
 
