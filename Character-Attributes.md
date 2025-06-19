@@ -122,3 +122,6 @@ It is advised to discuss with your GM what feat you want to take, and when such 
 
 _Brian the grease mage wants to do a party trick with sleight of hand to try and impress his other wizard friends. He's pretty good at simple stuff, but this one really requires some finesse. He's going to try and hide a whole crystal orb. He tries the trick a few times, covers it with a cloth, tries to move it smoothly out from underneath, but just keeps dropping it! Until finally, he realizes the trick. He wasn't moving with the orb, and now finally he can stow away a larger item into his bags without raising alarm. Great work, Brian! We're proud of you._
 
+# Traits
+Character Traits are indicators for effects. A human character may have the human trait. A character with a certain score in an ability may have a trait related to that ability. Others might have traits based on their backgrounds.
+When an ability calls for an indicator, or a prerequisite trait, it's 
